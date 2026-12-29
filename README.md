@@ -1,6 +1,7 @@
 # Timer báo thức 4 kênh trên FPGA
 
-Báo cáo môn **Thiết kế hệ thống nhúng** — Đề tài 30: thiết kế Timer so sánh bộ đếm với 4 giá trị hẹn và phát tín hiệu ngắt.
+Báo cáo môn **Thiết kế hệ thống nhúng** — Đề tài 30: thiết kế Timer so sánh bộ đếm với 4 giá trị hẹn và phát tín hiệu ngắt.                                                  
+**Video Demo:**https://drive.google.com/drive/folders/1Bex-VBIzVOzvd2yMYLlMSt40GNRDErzO?usp=drive_link
 
 ## Giới thiệu
 
